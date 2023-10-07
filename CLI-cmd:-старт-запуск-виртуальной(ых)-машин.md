@@ -9,3 +9,8 @@ cbsd bstart <VMNAME>
 ```
 cbsd bstart vm1 vm2 vm3 vm4
 ```
+
+Если ВМ уже активная, errcode будет '1' и произвольный вывод в stdout, например:
+```
+Virtual machine vm1 already running, jid: 6471
+```
