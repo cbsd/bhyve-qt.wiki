@@ -38,7 +38,7 @@ runasap=1 = параметр может регулировать автомат�
 ```
 
 Пример qtemu:
-![test](/images/profile1.png)
+
 ![profile1](/images/profile1.png)
 
 ![profile2](/images/profile2.png)
@@ -55,7 +55,7 @@ runasap=1 = параметр может регулировать автомат�
 
 ![summary](/images/summary.png)
 
-Пример clonos с менеджментом authkey для cloud ВМ
+Пример clonos с менеджментом authkey для cloud ВМ:
 
 ![authkey1](/images/authkey1.png)
 
