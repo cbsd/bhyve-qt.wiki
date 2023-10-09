@@ -2,6 +2,8 @@ Welcome to the qtbhyve wiki!
 
 ## подготовка к работе со стороны пользователя:
 
+1)
+
 При работе в режиме localhost, работаем с shell/cmd командами напрямую через sudo/doas. Вариант с sudo: от пользователя требуем, что его хост имеет настройку в sudoers.d вида:
 
 ```
@@ -14,6 +16,10 @@ xuser   ALL=(ALL) NOPASSWD:SETENV: CBSD_CMD
 ```
 /usr/local/bin/sudo /usr/local/bin/cbsd [bcreate|bremove|bstop|bstart] ..
 ```
+
+2) пользователь, работающий с приложением, должен входить в группу 'cbsd':
+
+% pw groupmod cbsd -m xuser
 
 ## со стороны кода:
 
