@@ -36,3 +36,31 @@ runasap=1 = параметр может регулировать автомат�
  ci_user_pw_user=   - set password for cloud-init user.
  ci_user_pw_root=   - set password for 'root' user.
 ```
+
+Пример qtemu:
+
+![profile1](/images/profile1.png)
+
+![profile2](/images/profile2.png)
+
+![cpu-toplogy](/images/cpu-topology.png)
+
+![cpu-toplogy](/images/cpu-topology.png)
+
+![vm_ram](/images/vm_ram.png)
+
+![imgsize](/images/imgsize.png)
+
+![imgsize1](/images/imgsize1.png)
+
+![summary](/images/summary.png)
+
+Пример clonos с менеджментом authkey для cloud ВМ
+
+![authkey1](/images/authkey1.png)
+
+![authkey2](/images/authkey2.png)
+
+![authkey3](/images/authkey3.png)
+
+![authkey4](/images/authkey4.png)
