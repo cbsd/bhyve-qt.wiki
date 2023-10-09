@@ -38,7 +38,7 @@ runasap=1 = параметр может регулировать автомат�
 ```
 
 Пример qtemu:
-
+![test](/images/profile1.png)
 ![profile1](/images/profile1.png)
 
 ![profile2](/images/profile2.png)
