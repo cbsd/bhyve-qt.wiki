@@ -32,15 +32,18 @@
 |virtio_rnd           | Advanced bhyve options [boolean]    |                             |                y                  |            |
 |uuid                 | Advanced bhyve options [string]     |                             |                y                  |            |
 |boot_delay           | Advanced bhyve options [string]     |                             |                y                  |            |
+|bhyve_flags          | Advanced bhyve options [string]     |                             |                y                  |            |
+|cd_boot_firmware     | Advanced bhyve options [string]     |                             |                y                  |            |
+|hdd_boot_firmware    | Advanced bhyve options [string]     |                             |                y                  |            |
 
-vnc_options:
-  vnc_resolution *dropdown*[1]
-  vnc_tcp_bind: [127.0.0.1]
-  vm_vnc_port: [int]
-  vnc_password: [string]
-bhyve_flags: [string]
-cd_boot_firmware: [string]
-hdd_boot_firmware: [string]
+
+
+|  vnc_options |             описание                 |
+|-----------   |--------------------------------------|
+|vnc_resolution| разрешение VNC, [dropdown] *[1]      |
+| vnc_tcp_bind | dropdown из [ '0.0.0.0', '127.0.0.1' |
+| vm_vnc_port  | port VNC, [int]                      |
+| vnc_password | пароль VNC [string]                  |
 
 __
 *[1] 
