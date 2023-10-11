@@ -1,35 +1,34 @@
-|название параметра  | описание                            | учавствует при создании ВМ? | учавствует при редактировании ВМ  | примечение |
+|название параметра  | описание                            | учавствует при создании ВМ? | учавствует при редактировании ВМ  | примечание |
+|--------------------|-------------------------------------|-----------------------------|-----------------------------------|------------|
 |vm_os_type          |тип ОС: 'windows', 'linux', 'bsd' .. |            y                |                                   |            |
-vm_os_profile        |профиль ОС: 'ubuntu','oracle'        |            y                |                                   |            |
-vm_package           |группированный vm_ram/vm_cpus/imgsize|            y                |                y                  |            |
-name                 |человеческое имя ВМ                  |            y                |                y                  |            |
-hostname             |гостевой hostname машины             |            y                |                                   |    cloud   |
-imgsize              |размер первого диска [int/string]    |            y                |                y                  |            |
-ip_addr              |IP адрес(а): гостевой машины [CIDR]  |            y                |                                   |    cloud   |
-vm_ram               |объем RAM   VM    [int/string]       |            y                |                y                  |            |
-vm_cpus              |кол-во vCPU VM    [int]              |            y                |                y                  |            |
-vm_iso_path          |путь к ISO образу [strings]          |            y                |                y                  |            |
-astart               |запускать ВМ на старте? [boolean]    |            y                |                y                  |            |
-xhci                 | USB? [boolean]                      |            y                |                y                  |            |
-tablet               | Tablet device [boolean]             |            y                |                y                  |            |
-fbuf                 | Framebuffer device [boolean]        |            y                |                y                  |            |
-interface            | Uplink interface [dropdown/list]    |            y                |                y                  |            |
-imgtype              | тип диска по-умолчанию [list](*2)   |            y                |                y                  |            |
-vm_cpu_topology      | топология CPU, вместо vm_cpus(*3)   |            y                |                y                  |            |
-audio_options        | Sound? 
-
-Bhyve-specific опции (advanced):
-  generate_acpi [x]
-  wire_memory [ ]
-  rts_keeps_uts [ ]
-  force_msi_irq [ ]
-  x2apic_mode [ ]
-  mbtaple_gen [ ]
-  ignore_msr_acc [x]
-  double_acpi [ ]
-  virtio_rnd [x]
-  uuid [string]
-  boot_delay [int]
+|vm_os_profile        |профиль ОС: 'ubuntu','oracle'        |            y                |                                   |            |
+|vm_package           |группированный vm_ram/vm_cpus/imgsize|            y                |                y                  |            |
+|name                 |человеческое имя ВМ                  |            y                |                y                  |            |
+|hostname             |гостевой hostname машины             |            y                |                                   |    cloud   |
+|imgsize              |размер первого диска [int/string]    |            y                |                y                  |            |
+|ip_addr              |IP адрес(а): гостевой машины [CIDR]  |            y                |                                   |    cloud   |
+|vm_ram               |объем RAM   VM    [int/string]       |            y                |                y                  |            |
+|vm_cpus              |кол-во vCPU VM    [int]              |            y                |                y                  |            |
+|vm_iso_path          |путь к ISO образу [strings]          |            y                |                y                  |            |
+|astart               |запускать ВМ на старте? [boolean]    |            y                |                y                  |            |
+|xhci                 | USB? [boolean]                      |            y                |                y                  |            |
+|tablet               | Tablet device [boolean]             |            y                |                y                  |            |
+|fbuf                 | Framebuffer device [boolean]        |            y                |                y                  |            |
+|interface            | Uplink interface [dropdown/list]    |            y                |                y                  |            |
+|imgtype              | тип диска по-умолчанию [list](*2)   |            y                |                y                  |            |
+|vm_cpu_topology      | топология CPU, вместо vm_cpus(*3)   |            y                |                y                  |            |
+|audio_options        | Sound?                              |            y                |                y                  |            |
+|generate_acpi        | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|wire_memory          | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|rts_keeps_uts        | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|force_msi_irq        | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|x2apic_mode          | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|mbtaple_gen          | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|ignore_msr_acc       | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|double_acpi          | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|virtio_rnd           | Advanced bhyve options [boolean]    |            y                |                y                  |            |
+|uuid                 | Advanced bhyve options [string]     |            y                |                y                  |            |
+|boot_delay           | Advanced bhyve options [string]     |            y                |                y                  |            |
 
 vnc_options:
   vnc_resolution *dropdown*[1]
