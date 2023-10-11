@@ -7,6 +7,9 @@
 |hostname             |гостевой hostname машины             |            y                |                                   |    cloud   |
 |imgsize              |размер первого диска [int/string]    |            y                |                y                  |            |
 |ip_addr              |IP адрес(а): гостевой машины [CIDR]  |            y                |                                   |    cloud   |
+|gw                   |Gateway гостевой машины [IPv4|IPv6]  |            y                |                                   |    cloud   |
+|authkey              |Publickey для cloudinit усера[string]|            y                |                                   |    cloud   |
+|nameserver           |Nameserver гостевой ОС               |            y                |                                   |    cloud   |
 |vm_ram               |объем RAM   VM    [int/string]       |            y                |                y                  |            |
 |vm_cpus              |кол-во vCPU VM    [int]              |            y                |                y                  |            |
 |vm_iso_path          |путь к ISO образу [strings]          |            y                |                y                  |            |
