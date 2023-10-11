@@ -1,6 +1,6 @@
-|название параметра  | описание                            | учавствует при создании ВМ? | учавствует при редактировании ВМ  | примечание |
-|--------------------|-------------------------------------|-----------------------------|-----------------------------------|------------|
-|vm_os_type          |тип ОС: 'windows', 'linux', 'bsd' .. |            y                |                                   |            |
+|название параметра  | описание                             | учавствует при создании ВМ? | учавствует при редактировании ВМ  | примечание |
+|--------------------|--------------------------------------|-----------------------------|-----------------------------------|------------|
+|vm_os_type          |тип ОС: 'windows', 'linux', 'bsd' ..  |            y                |                                   |            |
 |vm_os_profile        |профиль ОС: 'ubuntu','oracle'        |            y                |                                   |            |
 |vm_package           |группированный vm_ram/vm_cpus/imgsize|            y                |                y                  |            |
 |name                 |человеческое имя ВМ                  |            y                |                y                  |            |
@@ -14,24 +14,24 @@
 |vm_cpus              |кол-во vCPU VM    [int]              |            y                |                y                  |            |
 |vm_iso_path          |путь к ISO образу [strings]          |            y                |                y                  |            |
 |astart               |запускать ВМ на старте? [boolean]    |            y                |                y                  |            |
-|xhci                 | USB? [boolean]                      |            y                |                y                  |            |
-|tablet               | Tablet device [boolean]             |            y                |                y                  |            |
-|fbuf                 | Framebuffer device [boolean]        |            y                |                y                  |            |
+|xhci                 | USB? [boolean]                      |                             |                y                  |            |
+|tablet               | Tablet device [boolean]             |                             |                y                  |            |
+|fbuf                 | Framebuffer device [boolean]        |                             |                y                  |            |
 |interface            | Uplink interface [dropdown/list]    |            y                |                y                  |            |
 |imgtype              | тип диска по-умолчанию [list](*2)   |            y                |                y                  |            |
 |vm_cpu_topology      | топология CPU, вместо vm_cpus(*3)   |            y                |                y                  |            |
 |audio_options        | Sound?                              |            y                |                y                  |            |
-|generate_acpi        | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|wire_memory          | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|rts_keeps_uts        | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|force_msi_irq        | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|x2apic_mode          | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|mbtaple_gen          | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|ignore_msr_acc       | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|double_acpi          | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|virtio_rnd           | Advanced bhyve options [boolean]    |            y                |                y                  |            |
-|uuid                 | Advanced bhyve options [string]     |            y                |                y                  |            |
-|boot_delay           | Advanced bhyve options [string]     |            y                |                y                  |            |
+|generate_acpi        | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|wire_memory          | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|rts_keeps_uts        | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|force_msi_irq        | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|x2apic_mode          | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|mbtaple_gen          | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|ignore_msr_acc       | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|double_acpi          | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|virtio_rnd           | Advanced bhyve options [boolean]    |                             |                y                  |            |
+|uuid                 | Advanced bhyve options [string]     |                             |                y                  |            |
+|boot_delay           | Advanced bhyve options [string]     |                             |                y                  |            |
 
 vnc_options:
   vnc_resolution *dropdown*[1]
@@ -66,3 +66,7 @@ sockets= [int]
 cores= [int]
 threads= [int]
 ```
+
+Комментарий относительно '**учавствует при создании ВМ?**' - дать править эти параметры все же можно при create, однако 
+чтобы не переутруждать-насыщать flow для максимально быстрого создания, их лучше не выводить - каждый профиль имеет свой персональный
+preset этих параметров, поэтому если усер хочет иметь отличные от 'заводских' параметры - пусть делает свой профиль (за рамками `app`)
